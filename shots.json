@@ -1,0 +1,86 @@
+{
+ "duration_s": 67.731,
+ "flash": [
+  124,
+  128
+ ],
+ "fps": 30,
+ "note": "1 hook revolving door golden, 2 setting Boston queue golden, 3 licensed 460 nearly 1000 hall, 4 paper palms drapes, 5 lounge flame disputed, 6 flames smoke drapes, 7 revolving door jammed, 8 locked bricked inward exits, 9 waiter side door escape, 10 memorial candles golden, 11 funnel analogy theatre, 12 reforms exit sign outward, 13 modern side doors, 14 glowing sign candles golden, 15 find nearest exit golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 124
+  },
+  {
+   "id": 2,
+   "a": 124,
+   "b": 275
+  },
+  {
+   "id": 3,
+   "a": 275,
+   "b": 412
+  },
+  {
+   "id": 4,
+   "a": 412,
+   "b": 538
+  },
+  {
+   "id": 5,
+   "a": 538,
+   "b": 708
+  },
+  {
+   "id": 6,
+   "a": 708,
+   "b": 799
+  },
+  {
+   "id": 7,
+   "a": 799,
+   "b": 908
+  },
+  {
+   "id": 8,
+   "a": 908,
+   "b": 1023
+  },
+  {
+   "id": 9,
+   "a": 1023,
+   "b": 1118
+  },
+  {
+   "id": 10,
+   "a": 1118,
+   "b": 1221
+  },
+  {
+   "id": 11,
+   "a": 1221,
+   "b": 1459
+  },
+  {
+   "id": 12,
+   "a": 1459,
+   "b": 1605
+  },
+  {
+   "id": 13,
+   "a": 1605,
+   "b": 1778
+  },
+  {
+   "id": 14,
+   "a": 1778,
+   "b": 1887
+  },
+  {
+   "id": 15,
+   "a": 1887,
+   "b": 2032
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+node_modules
+out/
+tmp/
+stills/
+audio/_cache/
+audio/_premaster.wav
+remotion/out/
+remotion/tmp/
+remotion/stills/
+__pycache__/

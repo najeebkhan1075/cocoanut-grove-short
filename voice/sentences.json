@@ -1,0 +1,147 @@
+{
+ "full_duration": 67.731333,
+ "sentence_sum_raw": 70.769585,
+ "scale": 0.9570683931522278,
+ "sentences": [
+  {
+   "sentence": "A single revolving door became the trap in America's deadliest nightclub fire.",
+   "start": 0.0,
+   "end": 4.118,
+   "duration": 4.118,
+   "words": 12
+  },
+  {
+   "sentence": "On the twenty-eighth of November, nineteen forty-two, Boston's Cocoanut Grove was packed for a Saturday night.",
+   "start": 4.118,
+   "end": 9.166,
+   "duration": 5.048,
+   "words": 16
+  },
+  {
+   "sentence": "It was licensed for about four hundred and sixty people.",
+   "start": 9.166,
+   "end": 11.862,
+   "duration": 2.696,
+   "words": 10
+  },
+  {
+   "sentence": "Nearly a thousand were inside.",
+   "start": 11.862,
+   "end": 13.738,
+   "duration": 1.876,
+   "words": 5
+  },
+  {
+   "sentence": "Paper palm trees and cloth decorations filled the rooms, lovely to look at, and ready to burn.",
+   "start": 13.738,
+   "end": 17.938,
+   "duration": 4.2,
+   "words": 17
+  },
+  {
+   "sentence": "Shortly after ten, fire began in the downstairs lounge.",
+   "start": 17.938,
+   "end": 21.318,
+   "duration": 3.38,
+   "words": 9
+  },
+  {
+   "sentence": "Its exact cause is still disputed.",
+   "start": 21.318,
+   "end": 23.603,
+   "duration": 2.286,
+   "words": 6
+  },
+  {
+   "sentence": "Within minutes, flames and smoke raced through the crowded club.",
+   "start": 23.603,
+   "end": 26.628,
+   "duration": 3.024,
+   "words": 10
+  },
+  {
+   "sentence": "People rushed for the main entrance, but the revolving door jammed under the pressure.",
+   "start": 26.628,
+   "end": 30.254,
+   "duration": 3.626,
+   "words": 14
+  },
+  {
+   "sentence": "Other exits were locked, blocked, hidden, or opened inward against the crowd.",
+   "start": 30.254,
+   "end": 34.098,
+   "duration": 3.845,
+   "words": 12
+  },
+  {
+   "sentence": "Waiters unlocked one side door, and some people escaped that way.",
+   "start": 34.098,
+   "end": 37.259,
+   "duration": 3.161,
+   "words": 11
+  },
+  {
+   "sentence": "Four hundred and ninety-two people died.",
+   "start": 37.259,
+   "end": 39.272,
+   "duration": 2.012,
+   "words": 6
+  },
+  {
+   "sentence": "Many more were injured.",
+   "start": 39.272,
+   "end": 40.71,
+   "duration": 1.438,
+   "words": 4
+  },
+  {
+   "sentence": "Think of a full theatre emptying through one narrow funnel: the funnel, not the crowd, sets the speed.",
+   "start": 40.71,
+   "end": 45.457,
+   "duration": 4.747,
+   "words": 18
+  },
+  {
+   "sentence": "Here, the funnel was a door built for one person at a time.",
+   "start": 45.457,
+   "end": 48.618,
+   "duration": 3.161,
+   "words": 13
+  },
+  {
+   "sentence": "Afterwards, laws changed across America: exits stayed unlocked, clearly signed, and opened outward.",
+   "start": 48.618,
+   "end": 53.501,
+   "duration": 4.884,
+   "words": 13
+  },
+  {
+   "sentence": "Revolving doors needed ordinary side doors, flammable decorations were banned, and occupancy limits were enforced.",
+   "start": 53.501,
+   "end": 59.26,
+   "duration": 5.759,
+   "words": 15
+  },
+  {
+   "sentence": "Every glowing exit sign today carries a quiet promise made in their memory.",
+   "start": 59.26,
+   "end": 62.913,
+   "duration": 3.653,
+   "words": 13
+  },
+  {
+   "sentence": "Find your nearest exit.",
+   "start": 62.913,
+   "end": 64.434,
+   "duration": 1.52,
+   "words": 4
+  },
+  {
+   "sentence": "It is there because Boston learned, at terrible cost, why it must be.",
+   "start": 64.434,
+   "end": 67.731,
+   "duration": 3.298,
+   "words": 13
+  }
+ ]
+}

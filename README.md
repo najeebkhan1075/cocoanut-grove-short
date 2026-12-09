@@ -1,0 +1,4 @@
+# Cocoanut Grove Fire short
+Queue 5 #6 cartoon 3D short: Cocoanut Grove Fire (Boston, 28 Nov 1942) — overcrowded nightclub (licensed ~460, nearly 1000 inside), paper palms and cloth decorations, fire in the downstairs lounge (exact cause still disputed), revolving door jammed, other exits locked/blocked/hidden/inward, waiters unlocked one side door, 492 died (memorial tone, no bodies/jokes), funnel analogy, reforms: unlocked signed outward exits, revolving doors flanked by side doors, flammable decorations banned, occupancy limits enforced.
+Composition CocoanutGroveShort, 2032 frames, 30 fps, 2K 1440x2560 final.
+Workflow: ~/workspace/cocoanut-grove-workflow-render.yml (add via GitHub web UI, trigger, watchman). 20 chunks, env-mode CHUNK_START/CHUNK_END/SCALE=1.3333, %05d.jpeg stitch, -framerate 30 before -i, no -shortest, Release v1.0. GitHub is the render platform. Repo najeebkhan1075/cocoanut-grove-short (no workflow files in repo push).
